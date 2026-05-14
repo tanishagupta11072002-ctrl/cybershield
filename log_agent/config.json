@@ -1,0 +1,10 @@
+{
+  "paths": [
+    "C:\\Windows\\System32\\winevt\\Logs"
+  ],
+  "recursive": true,
+  "backend_url": "http://127.0.0.1:5000/upload",
+  "api_key": "",
+  "min_bytes_for_hash": 1,
+  "debounce_seconds": 1.0
+}
